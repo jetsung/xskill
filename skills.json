@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:43:47.964Z",
+  "updated_at": "2026-11-29T14:47:10.404Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3339,7 +3339,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "commit_hash": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
       "skills": [
         {
           "name": "wait-what",
@@ -3580,7 +3580,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "cd541a0ca084522f178e95e18ba250b21fb3a7f7",
+      "commit_hash": "bf31e0b5d18a225809daff8c65d2f081d5178c97",
       "skills": [
         {
           "name": "openspec",
