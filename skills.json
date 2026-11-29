@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T14:46:45.305Z",
+  "updated_at": "2026-11-29T04:43:47.964Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3580,7 +3580,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "dff0188f8bfb526cd19390331fc3dfb10381fb88",
+      "commit_hash": "cd541a0ca084522f178e95e18ba250b21fb3a7f7",
       "skills": [
         {
           "name": "openspec",
