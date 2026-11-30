@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:31:41.401Z",
+  "updated_at": "2026-11-30T05:17:28.197Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf",
+      "commit_hash": "2824beb742e016ff49afa323849982ffadecbf67",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -221,7 +221,7 @@
         {
           "name": "flowstudio-power-automate-monitoring",
           "path": "skills/flowstudio-power-automate-monitoring/SKILL.md",
-          "description": "Pro+ subscription required. Tenant-wide Power Automate monitoring using the FlowStudio MCP cached store: failure rates, run-health trends, maker/app inventory, inactive owners, and compliance/health reports. Use only for aggregated tenant views. For one environment, one flow, run control, or root-cause debugging, use flowstudio-power-automate-mcp, flowstudio-power-automate-debug, or the server monitor-flow bundle. Requires FlowStudio for Teams or MCP Pro+.",
+          "description": "Pro+ subscription required. Tenant-wide Power Automate monitoring using the FlowStudio MCP cached store: failure rates, run-health trends, maker/app inventory, inactive owners, and compliance/health reports. Use only for aggregated tenant views. For one environment, one flow, run control, or root-cause debugging, use flowstudio-power-automate-mcp, flowstudio-power-automate-debug, or the server monitor-flow bundle. Requires MCP Pro+.",
           "version": ""
         },
         {
@@ -765,6 +765,18 @@
           "version": ""
         },
         {
+          "name": "flowstudio-power-apps-canvas-mcp",
+          "path": "skills/flowstudio-power-apps-canvas-mcp/SKILL.md",
+          "description": "Ground rules for Power Apps canvas apps through FlowStudio MCP: the canvas tools, edit sessions, draft versus live, and long calls and timeouts. Load this skill first for any canvas app work, before `flowstudio-power-apps-canvas-read`, `flowstudio-power-apps-canvas-edit` or `flowstudio-power-apps-canvas-ship`, and when a canvas call behaves strangely: a timeout that may still have created something, a push stuck importing, a session that moved, or draft-versus-live confusion. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app",
+          "version": ""
+        },
+        {
+          "name": "intent-drift",
+          "path": "skills/intent-drift/SKILL.md",
+          "description": "Use when the user asks whether current work still matches the original request, or when an agent has made several edits and is about to continue. Compares the working-tree diff against the stated request and lists out-of-scope changes before more edits are made.",
+          "version": ""
+        },
+        {
           "name": "java-upgrade",
           "path": "skills/java-upgrade/SKILL.md",
           "description": "Upgrade a Java project to a newer JDK (11 to 17, 17 to 21, 21 to 25) and adopt the new language and library features. Detects the current Java version from the build files, then loads only the matching per-version guide. Use when the user asks to upgrade Java, modernize Java code, or adopt records, sealed classes, pattern matching, virtual threads or other new Java features. For automated end-to-end upgrades see the modernize-java plugin.",
@@ -1111,6 +1123,12 @@
           "path": "skills/poka-yoke/SKILL.md",
           "description": "Mistake-proof code so misuse cannot be expressed, rather than warning against it. Use when designing an interface, schema, or state machine and the user wants it hard to get wrong (\"make invalid states unrepresentable\", \"so callers cannot screw it up\", \"type-safe API\", \"pit of success\"); when auditing existing code for footguns (\"what could bite us here\", \"what is easy to misuse\", \"poka-yoke this repo\", \"review this diff for ways to get it wrong\"); or when a bug has recurred and the fix must close the class rather than the case (\"make sure this never happens again\", \"this is the third time\"). Especially for money, auth, permissions, deletion, migrations, and pipelines where failure is silent. Classifies every finding by what happens when the mistake occurs and how the device notices, which is what keeps it from collapsing into generic code review.",
           "version": "1.0"
+        },
+        {
+          "name": "ingress-nginx-security-backport",
+          "path": "skills/ingress-nginx-security-backport/SKILL.md",
+          "description": "Backport specific CVE fixes to a selected older Kubernetes ingress-nginx controller release, preparing a maintained fork and PR with a reproducible image build, CI integration tests, and an evidence-based confidence summary. Also use to verify an existing backport.",
+          "version": ""
         },
         {
           "name": "copilot-sdk",
@@ -1761,6 +1779,12 @@
           "version": ""
         },
         {
+          "name": "flowstudio-power-apps-canvas-edit",
+          "path": "skills/flowstudio-power-apps-canvas-edit/SKILL.md",
+          "description": "Build and change Power Apps canvas apps through FlowStudio MCP: create apps, add and restyle screens and controls, write Power Fx, build galleries, and connect Dataverse, SharePoint, connectors and flows, all as named edits the server checks. Load this skill when asked to: create an app, add or change a screen or control, write or fix a Power Fx formula, add a gallery or table, connect a data source or flow, fix a layout, or improve an app's quality score. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app",
+          "version": ""
+        },
+        {
           "name": "scout-issue",
           "path": "skills/scout-issue/SKILL.md",
           "description": "Use when a developer wants to find the best GitHub issues to contribute to in a repository. Invoke with /scout-issue or ask to find good first issues, beginner-friendly issues, or open source work. Asks about experience level, technical skills, time, and contribution type, then searches GitHub issues, scores them, and presents ranked recommendations with match analysis.",
@@ -2145,6 +2169,12 @@
           "version": ""
         },
         {
+          "name": "flowstudio-power-apps-canvas-read",
+          "path": "skills/flowstudio-power-apps-canvas-read/SKILL.md",
+          "description": "Inspect, audit and diagnose Power Apps canvas apps through FlowStudio MCP: control trees, formulas, data sources and their columns, formula checks, a quality score, version diffs, and what the published app actually contains. Load this skill when asked to: find the formula or control behind a behavior, check formulas for errors, list data sources and columns, score an app's quality, compare versions, find when something broke, or confirm what users are running. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app",
+          "version": ""
+        },
+        {
           "name": "npm-trusted-publishing",
           "path": "skills/npm-trusted-publishing/SKILL.md",
           "description": "Set up or fix npm trusted publishing (OIDC) in GitHub Actions and remove NPM_TOKEN. Use for ENEEDAUTH, E404 on PUT, E422 repository.url, or migrating off 2FA-bypass tokens before January 2027.",
@@ -2393,7 +2423,7 @@
         {
           "name": "flowstudio-power-automate-governance",
           "path": "skills/flowstudio-power-automate-governance/SKILL.md",
-          "description": "Govern Power Automate flows and Power Apps at scale using the FlowStudio MCP cached store. Classify flows by business impact, detect orphaned resources, audit connector usage, enforce compliance standards, manage notification rules, and compute governance scores — all without Dataverse or the CoE Starter Kit. Load this skill when asked to: tag or classify flows, set business impact, assign ownership, detect orphans, audit connectors, check compliance, compute archive scores, manage notification rules, run a governance review, generate a compliance report, offboard a maker, or any task that involves writing governance metadata to flows. Requires a FlowStudio for Teams or MCP Pro+ subscription — see https://mcp.flowstudio.app",
+          "description": "Govern Power Automate flows and Power Apps at scale using the FlowStudio MCP cached store. Classify flows by business impact, detect orphaned resources, audit connector usage, enforce compliance standards, manage notification rules, and compute governance scores — all without Dataverse or the CoE Starter Kit. Load this skill when asked to: tag or classify flows, set business impact, assign ownership, detect orphans, audit connectors, check compliance, compute archive scores, manage notification rules, run a governance review, generate a compliance report, offboard a maker, or any task that involves writing governance metadata to flows. Requires an MCP Pro+ subscription — see https://mcp.flowstudio.app",
           "version": ""
         },
         {
@@ -2739,6 +2769,12 @@
           "version": ""
         },
         {
+          "name": "flowstudio-power-apps-canvas-ship",
+          "path": "skills/flowstudio-power-apps-canvas-ship/SKILL.md",
+          "description": "Push and publish Power Apps canvas app changes through FlowStudio MCP, and get out of trouble: refused pushes, apps that call flows, damaged drafts and Power Apps Studio saving over your work. Load this skill when asked to: push or publish canvas app changes, recover from a push refused because the app moved, fix a push that fails on a deleted flow, spot a damaged draft or restore a good version, or work alongside an open Power Apps Studio session. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app",
+          "version": ""
+        },
+        {
           "name": "sql-optimization",
           "path": "skills/sql-optimization/SKILL.md",
           "description": "Universal SQL performance optimization assistant for comprehensive query tuning, indexing strategies, and database performance analysis across all SQL databases (MySQL, PostgreSQL, SQL Server, Oracle). Provides execution plan analysis, pagination optimization, batch operations, and performance monitoring guidance.",
@@ -2879,7 +2915,7 @@
         {
           "name": "typescript-mcp-server-generator",
           "path": "skills/typescript-mcp-server-generator/SKILL.md",
-          "description": "Generate a complete MCP server project in TypeScript using the MCP TypeScript SDK v2 (@modelcontextprotocol/server) with tools, resources, and proper configuration",
+          "description": "Use this skill when the user wants to create a new Model Context Protocol (MCP) server in TypeScript or Node.js. Also use it to expose TypeScript code, an API, or a database to AI clients as MCP tools. The skill makes an npm project with the MCP TypeScript SDK 2.x, Vitest tests, and client configuration. Do not use it for an MCP client or for a server in another language.",
           "version": ""
         },
         {
