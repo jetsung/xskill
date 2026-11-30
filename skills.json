@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T05:17:28.197Z",
+  "updated_at": "2026-11-30T17:51:42.112Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3375,7 +3375,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+      "commit_hash": "adadb05629fd2a12717e1db6b4aa698116b6c3c9",
       "skills": [
         {
           "name": "wait-what",
@@ -3600,6 +3600,12 @@
           "version": ""
         },
         {
+          "name": "perfect-docs",
+          "path": "skills/in-progress/perfect-docs/SKILL.md",
+          "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+          "version": ""
+        },
+        {
           "name": "writing-beats",
           "path": "skills/in-progress/writing-beats/SKILL.md",
           "description": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
@@ -3616,7 +3622,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "bf31e0b5d18a225809daff8c65d2f081d5178c97",
+      "commit_hash": "d0ee451308f09992e6adbf1693c3d4f4c37424ed",
       "skills": [
         {
           "name": "openspec",
