@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:51:42.112Z",
+  "updated_at": "2026-12-01T08:10:45.316Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "2824beb742e016ff49afa323849982ffadecbf67",
+      "commit_hash": "c6c7ee0fccacd621aa968a4aa2a486caafe6e794",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -3375,7 +3375,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "adadb05629fd2a12717e1db6b4aa698116b6c3c9",
+      "commit_hash": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "skills": [
         {
           "name": "wait-what",
@@ -3622,7 +3622,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "d0ee451308f09992e6adbf1693c3d4f4c37424ed",
+      "commit_hash": "5ef1c351f2e66fff6a15a39d61b352746afd57b0",
       "skills": [
         {
           "name": "openspec",
