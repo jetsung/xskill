@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:10:45.316Z",
+  "updated_at": "2026-12-02T09:48:53.478Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -83,7 +83,7 @@
     {
       "source": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "commit_hash": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "commit_hash": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "skills": [
         {
           "name": "docx",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "c6c7ee0fccacd621aa968a4aa2a486caafe6e794",
+      "commit_hash": "248b8a4c2574212218cf6b219c9d8c6eca1eefca",
       "skills": [
         {
           "name": "batch-script-progress",
