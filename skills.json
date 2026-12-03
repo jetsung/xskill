@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:48:53.478Z",
+  "updated_at": "2026-12-03T14:10:53.397Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3212,12 +3212,12 @@
     {
       "source": "addyosmani/agent-skills",
       "url": "https://github.com/addyosmani/agent-skills",
-      "commit_hash": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "commit_hash": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "skills": [
         {
           "name": "performance-optimization",
           "path": "skills/performance-optimization/SKILL.md",
-          "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks.",
+          "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks. Use when asked why code is slow or how to make it fast, even when the code is pasted inline and the fix looks obvious.",
           "version": ""
         },
         {
@@ -3375,7 +3375,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "commit_hash": "793bb190af8077b579b3d0e1b6dcfc5f41c21f6f",
       "skills": [
         {
           "name": "wait-what",
@@ -3622,7 +3622,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "5ef1c351f2e66fff6a15a39d61b352746afd57b0",
+      "commit_hash": "7413e4142d8e1639f03dd718f654b771cc2b874d",
       "skills": [
         {
           "name": "openspec",
