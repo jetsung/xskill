@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:10:53.397Z",
+  "updated_at": "2026-12-04T09:24:56.466Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "248b8a4c2574212218cf6b219c9d8c6eca1eefca",
+      "commit_hash": "43a11657b19afaa96568f4736a14f80583b8f583",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -3115,8 +3115,14 @@
     {
       "source": "antfu/skills",
       "url": "https://github.com/antfu/skills",
-      "commit_hash": "0ecc25a6dcc805074133f7315fb6965450c70990",
+      "commit_hash": "24c471445371e4e254b8a38be19ad58483125b92",
       "skills": [
+        {
+          "name": "antfu-review",
+          "path": "skills/antfu-review/SKILL.md",
+          "description": "Review single or batched GitHub PRs in isolated worktrees - close spam or malicious PRs, approve first-time contributor CI, resolve merge conflicts, review high-level maintenance surface strictly, push clear fixes and simplifications, normalize the PR title, raise open questions to the user instead of commenting, and add a bot:reviewed label when ready. Use when asked to review PRs or process the PR queue.",
+          "version": "2026.12.04"
+        },
         {
           "name": "antfu-upgrade-deps",
           "path": "skills/antfu-upgrade-deps/SKILL.md",
@@ -3157,7 +3163,7 @@
           "name": "antfu-issue-triage",
           "path": "skills/antfu-issue-triage/SKILL.md",
           "description": "Triage open issues and PRs of the current GitHub repo - find already-fixed, duplicate, and spam items, suggest labels, gauge demand from reactions and comments, then present a table of proposed actions and comments for confirmation before touching anything. Use when asked to triage, organize, clean up, or groom issues and PRs.",
-          "version": "2026.11.05"
+          "version": "2026.12.04"
         },
         {
           "name": "nuxt",
@@ -3205,7 +3211,7 @@
           "name": "antfu-create-pr",
           "path": "skills/antfu-create-pr/SKILL.md",
           "description": "Create a reviewable GitHub pull request from the current branch with a Conventional Commits title, a concise evidence-based body, and before/after screenshots for UI changes. Use when asked to open, create, publish, or prepare a PR.",
-          "version": "2026.11.16"
+          "version": "2026.12.04"
         }
       ]
     },
@@ -3375,7 +3381,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "793bb190af8077b579b3d0e1b6dcfc5f41c21f6f",
+      "commit_hash": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
       "skills": [
         {
           "name": "wait-what",
