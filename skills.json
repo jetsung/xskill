@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-04T09:24:56.466Z",
+  "updated_at": "2026-12-04T20:06:44.517Z",
   "sources": [
     {
       "source": "jetsung/skills",
       "url": "https://github.com/jetsung/skills",
-      "commit_hash": "b349cccffcd71de0736482d4df653322dd54fab9",
+      "commit_hash": "0931dd2500e2d57ab455327c163ea40b9ad1395f",
       "skills": [
         {
           "name": "model-channel-sync",
           "path": "skills/model-channel-sync/SKILL.md",
-          "description": "管理 AI 模型渠道（provider）配置：①提取真正可用的免费/零价模型（抓取 → 筛选 → 连通性实测 → 剔除不可用 → 给出结论）； ②以 pi 等平台配置为基准，同步/更新渠道、模型、APIKEY 到多个 agent 工具（pi、zcode、dsh、omp、opencode、mimocode、qoder、codebuddy、dbx、atomcode 等）的配置文件。 凡用户提到\"获取/提取/列出 XX 渠道免费模型\"、\"从价格判断免费模型\"、\"查价格为零的模型\"、\"有哪些免费模型可用\"、 \"给 XX 渠道加免费模型\"、\"这个免费模型能用吗/测试一下\"、\"把模型更新到 pi/omp/opencode/mimocode/dsh/zcode/qoder/codebuddy/dbx/atomcode\"、 \"以 pi 为基准更新 XX 渠道\"、\"同步渠道/模型/APIKEY 到 XX\"、\"更新 XX 的 APIKEY\"、 \"同步到 mimocode / 覆盖 mimocode 的提供商 / pi 同步到 mimocode\"时，都应使用此技能。 支持配置文件中所有 OpenAI 兼容渠道（openrouter、kilo、opencode、newapi、nvidia、atomgit 等）。",
-          "version": "1.11.0"
+          "description": "管理 AI 模型渠道（provider）配置：①提取真正可用的免费/零价模型（抓取 → 筛选 → 连通性实测 → 剔除不可用 → 给出结论）； ②以 pi 等平台配置为基准，同步/更新渠道、模型、APIKEY 到多个 agent 工具（pi、zcode、dsh、omp、opencode、mimocode、kilo CLI、qoder、codebuddy、dbx、atomcode 等）的配置文件。 凡用户提到\"获取/提取/列出 XX 渠道免费模型\"、\"从价格判断免费模型\"、\"查价格为零的模型\"、\"有哪些免费模型可用\"、 \"给 XX 渠道加免费模型\"、\"这个免费模型能用吗/测试一下\"、\"把模型更新到 pi/omp/opencode/mimocode/kilo CLI/dsh/zcode/qoder/codebuddy/dbx/atomcode\"、 \"以 pi 为基准更新 XX 渠道\"、\"同步渠道/模型/APIKEY 到 XX\"、\"更新 XX 的 APIKEY\"、 \"同步到 mimocode / 覆盖 mimocode 的提供商 / pi 同步到 mimocode / 同步到 kilo CLI / 修复 kilo CLI 配置 / 把 opencode 配置迁移到 kilo CLI\"时，都应使用此技能。 支持配置文件中所有 OpenAI 兼容渠道（openrouter、kilo、opencode、newapi、nvidia、atomgit 等）。",
+          "version": "1.12.0"
         },
         {
           "name": "navi",
@@ -83,7 +83,7 @@
     {
       "source": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "commit_hash": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "commit_hash": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "skills": [
         {
           "name": "docx",
@@ -3115,7 +3115,7 @@
     {
       "source": "antfu/skills",
       "url": "https://github.com/antfu/skills",
-      "commit_hash": "24c471445371e4e254b8a38be19ad58483125b92",
+      "commit_hash": "891e3274dce6202665d6ad8bf5c5e629c102f31f",
       "skills": [
         {
           "name": "antfu-review",
@@ -3381,7 +3381,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+      "commit_hash": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
       "skills": [
         {
           "name": "wait-what",
