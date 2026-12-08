@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:56:39.216Z",
+  "updated_at": "2026-12-08T17:32:00.714Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3411,7 +3411,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "commit_hash": "9169c92c5e536f285f006f878095963b4afc675e",
       "skills": [
         {
           "name": "setup-ts-deep-modules",
