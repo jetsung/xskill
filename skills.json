@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:04:29.963Z",
+  "updated_at": "2026-12-09T19:44:18.572Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3145,7 +3145,7 @@
     {
       "source": "antfu/skills",
       "url": "https://github.com/antfu/skills",
-      "commit_hash": "cc6da2c38a4cd58ffd904f5841408b164b3f1436",
+      "commit_hash": "4d26183aa3b91563455ad335ddaecd110711b59c",
       "skills": [
         {
           "name": "antfu-review",
@@ -3236,6 +3236,12 @@
           "path": "skills/unocss/SKILL.md",
           "description": "UnoCSS instant atomic CSS engine, superset of Tailwind CSS. Use when configuring UnoCSS, writing utility rules, shortcuts, or working with presets like Wind, Icons, Attributify.",
           "version": "2026.9.25"
+        },
+        {
+          "name": "antfu-dispatcher",
+          "path": "skills/antfu-dispatcher/SKILL.md",
+          "description": "Turn this session into a master dispatcher that delegates tasks to isolated worker subagents, tracks branches and PRs on a persistent board, and auto-heals CI failures, conflicts, and bot/maintainer review comments.",
+          "version": "2026.12.09"
         },
         {
           "name": "antfu-create-pr",
@@ -3411,7 +3417,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "9169c92c5e536f285f006f878095963b4afc675e",
+      "commit_hash": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
       "skills": [
         {
           "name": "wait-what",
