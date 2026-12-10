@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:44:18.572Z",
+  "updated_at": "2026-12-10T12:10:33.386Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "a79765242d31b158ce279f11a88f7eb155a52aea",
+      "commit_hash": "fd7ed59cc7f06e827716d93460fd830fab64a4ac",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -1023,6 +1023,12 @@
           "version": ""
         },
         {
+          "name": "copilot-studio-agent-review",
+          "path": "skills/copilot-studio-agent-review/SKILL.md",
+          "description": "Review a Microsoft Copilot Studio agent before it goes to production: an exported solution .zip, an unpacked solution (pac CLI / SolutionPackager XML or Dataverse Git integration YAML) or a Copilot Studio VS Code extension clone (*.mcs.yml). Finds security risks (no authentication, maker credentials, hard-coded keys, exposed user tokens, plain HTTP, lowered content moderation, multi-tenant access, web search, custom MCP servers), grounding and instruction problems, generative-orchestration quality issues (missing, misplaced or duplicate descriptions, too many tools, trigger phrase problems), broken references (missing topics, flows and connection references, unknown global variables), reliability gaps (error details shown to users, no hand-off, redirect loops) and environment-specific values. Produces a prioritized AGENT REVIEW report with Microsoft Learn references. Use when asked to review, audit, harden or check a Copilot Studio agent, its topics, tools or knowledge, or whether it is ready to publish.",
+          "version": "1.0.0"
+        },
+        {
           "name": "structured-autonomy-generate",
           "path": "skills/structured-autonomy-generate/SKILL.md",
           "description": "Structured Autonomy Implementation Generator Prompt",
@@ -1277,7 +1283,7 @@
         {
           "name": "webapp-testing",
           "path": "skills/webapp-testing/SKILL.md",
-          "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+          "description": "Use this skill to verify a change in a local web app and to diagnose a broken or blank page. The skill opens the app in a real browser. It collects console errors, failed requests, and screenshots as evidence. Then it finds the cause in the code and confirms the fix. Use it when the user asks if a UI change works or reports a UI bug, a blank page, console errors, or failed requests. Do not use it to write a committed test suite, unit tests, API tests, or native mobile tests.",
           "version": ""
         },
         {
@@ -3417,7 +3423,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "commit_hash": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
       "skills": [
         {
           "name": "wait-what",
