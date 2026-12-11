@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:10:33.386Z",
+  "updated_at": "2026-12-11T08:45:42.064Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "fd7ed59cc7f06e827716d93460fd830fab64a4ac",
+      "commit_hash": "661f6a79af554bc8dde726805b757a35b3a6224a",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -1404,12 +1404,6 @@
           "name": "azure-resource-visualizer",
           "path": "skills/azure-resource-visualizer/SKILL.md",
           "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources. Use this skill when the user asks for a diagram of their Azure resources or help in understanding how the resources relate to each other.",
-          "version": ""
-        },
-        {
-          "name": "sap-cloud-integration",
-          "path": "skills/sap-cloud-integration/SKILL.md",
-          "description": "SAP Cloud Integration (CPI, part of SAP Integration Suite) runtime-specific guidance for building and troubleshooting iFlows. Use when writing or reviewing CPI Groovy scripts, choosing headers vs. exchange properties, designing exception subprocesses, JMS retry, idempotency or data store patterns, or diagnosing adapter errors (SFTP, HTTP/OAuth, SOAP, IDoc, OData, AS2, Cloud Connector) from Message Processing Log (MPL) text. Not for SAP PI/PO, ABAP development, or generic Java/Groovy outside CPI.",
           "version": ""
         },
         {
@@ -3670,7 +3664,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "4c2da48f1e439ebb8666a2c13c96f7252a3b1cfb",
+      "commit_hash": "e6dd0c847fca55c3569f7c95a814fc7933ea4c0d",
       "skills": [
         {
           "name": "openspec",
