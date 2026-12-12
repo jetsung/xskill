@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:45:42.064Z",
+  "updated_at": "2026-12-12T04:50:05.344Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3417,7 +3417,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "commit_hash": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "skills": [
         {
           "name": "wait-what",
@@ -3664,7 +3664,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "e6dd0c847fca55c3569f7c95a814fc7933ea4c0d",
+      "commit_hash": "051247716d725b5752d00274990cdafc6e5d6322",
       "skills": [
         {
           "name": "openspec",
@@ -4578,7 +4578,7 @@
     {
       "source": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "commit_hash": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit_hash": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "skills": [
         {
           "name": "diagnosing-superpowers",
