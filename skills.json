@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:50:05.344Z",
+  "updated_at": "2026-12-13T10:54:48.034Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3145,7 +3145,7 @@
     {
       "source": "antfu/skills",
       "url": "https://github.com/antfu/skills",
-      "commit_hash": "4d26183aa3b91563455ad335ddaecd110711b59c",
+      "commit_hash": "816b8d1a39fb785ebfc3a4f37fa0f3eab759e2eb",
       "skills": [
         {
           "name": "antfu-review",
@@ -3242,6 +3242,12 @@
           "path": "skills/antfu-dispatcher/SKILL.md",
           "description": "Turn this session into a master dispatcher that delegates tasks to isolated worker subagents, tracks branches and PRs on a persistent board, and auto-heals CI failures, conflicts, and bot/maintainer review comments.",
           "version": "2026.12.09"
+        },
+        {
+          "name": "antfu-repo-security",
+          "path": "skills/antfu-repo-security/SKILL.md",
+          "description": "Audit, harden, and triage GitHub repository and organization security - Actions workflows, secrets and environments, repo and org rulesets, member/collaborator permissions, 2FA/PAT/OAuth policies, npm Trusted Publishing (OIDC) branch binding, supply-chain defaults, and stolen-token workflow exfiltration incidents. Use when asked to audit or harden a repo or GitHub org, review GitHub Actions security, configure trusted publishing safely, or investigate suspicious CI runs.",
+          "version": "2026.12.13"
         },
         {
           "name": "antfu-create-pr",
@@ -3417,7 +3423,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+      "commit_hash": "7dd7987c1ed67ba8703b93955830fc755546ec21",
       "skills": [
         {
           "name": "wait-what",
@@ -3664,12 +3670,12 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "051247716d725b5752d00274990cdafc6e5d6322",
+      "commit_hash": "288182470c89874d098609396b98ce129ff4d4ab",
       "skills": [
         {
           "name": "openspec",
           "path": "skills/openspec/SKILL.md",
-          "description": "The starting point for anything OpenSpec. Use when the user asks for OpenSpec work without naming a skill, is unsure how to do something in OpenSpec, asks where a change stands or what to do next, or asks for several OpenSpec steps at once. Also use when the user says \"openspec\" and no more specific OpenSpec skill fits.",
+          "description": "The starting point for anything OpenSpec. Use for any edit to openspec/config.yaml, even a single rule. Use when the user asks for OpenSpec work without naming a skill, is unsure how to do something in OpenSpec, asks where a change stands or what to do next, or asks for several OpenSpec steps at once. Also use when the user says \"openspec\" and no more specific OpenSpec skill fits.",
           "version": "1.0"
         },
         {
