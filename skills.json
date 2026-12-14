@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:54:48.034Z",
+  "updated_at": "2026-12-14T02:57:51.154Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "661f6a79af554bc8dde726805b757a35b3a6224a",
+      "commit_hash": "230ca89f0670b8a598e2f7509236498704e4830c",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -1875,6 +1875,12 @@
           "version": ""
         },
         {
+          "name": "d2-erd-to-entities",
+          "path": "skills/d2-erd-to-entities/SKILL.md",
+          "description": "Convert a D2 (.d2) database/ER diagram into C# Entity Framework Core entities and create them in the project. Use when the user supplies a D2 ERD (sql_table shapes) and wants EF Core entity classes, configurations, DbContext updates, or migrations generated from it. Inverse of efcore-d2-db-diagram.",
+          "version": ""
+        },
+        {
           "name": "sql-object-impact-analysis",
           "path": "skills/sql-object-impact-analysis/SKILL.md",
           "description": "Before modifying a table, column, stored procedure, view, or trigger in a legacy codebase, trace every place that references it — across other SQL objects (procs, views, triggers) AND application code (C#, Angular/TypeScript, JS, or any language in the repo) — and produce a structured blast-radius report so you know what breaks before you change it. Use when the user asks 'what uses this column/table/procedure', 'is it safe to change X', 'what depends on this', 'impact of renaming/dropping X', or before any schema/proc modification in an unfamiliar or legacy codebase. Not for privacy/PII exposure analysis (see data-breach-blast-radius) or query performance tuning (see sql-optimization).",
@@ -3423,7 +3429,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "commit_hash": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
       "skills": [
         {
           "name": "wait-what",
