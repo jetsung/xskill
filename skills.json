@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:57:51.154Z",
+  "updated_at": "2026-12-14T23:58:06.421Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "230ca89f0670b8a598e2f7509236498704e4830c",
+      "commit_hash": "1204743038781e9e9c17b807124be0326223be97",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -3429,7 +3429,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
+      "commit_hash": "665a2d04a818b88e57e5f535f958794134857c25",
       "skills": [
         {
           "name": "wait-what",
@@ -3600,12 +3600,6 @@
           "version": ""
         },
         {
-          "name": "setup-pre-commit",
-          "path": "skills/misc/setup-pre-commit/SKILL.md",
-          "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
-          "version": ""
-        },
-        {
           "name": "scaffold-exercises",
           "path": "skills/misc/scaffold-exercises/SKILL.md",
           "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
@@ -3676,7 +3670,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "288182470c89874d098609396b98ce129ff4d4ab",
+      "commit_hash": "f0c26a9584064f615d520e5589d070adaaaafc78",
       "skills": [
         {
           "name": "openspec",
@@ -7040,7 +7034,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "commit_hash": "a708b41a936c9aeb073f5cf0baaa4b5ff003f7ad",
       "skills": [
         {
           "name": "network-interface-health",
