@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:58:06.421Z",
+  "updated_at": "2026-12-15T18:23:06.657Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "1204743038781e9e9c17b807124be0326223be97",
+      "commit_hash": "ecb02268b515947916b88e818aa253de7cab48e0",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -3151,7 +3151,7 @@
     {
       "source": "antfu/skills",
       "url": "https://github.com/antfu/skills",
-      "commit_hash": "816b8d1a39fb785ebfc3a4f37fa0f3eab759e2eb",
+      "commit_hash": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
       "skills": [
         {
           "name": "antfu-review",
@@ -3247,7 +3247,7 @@
           "name": "antfu-dispatcher",
           "path": "skills/antfu-dispatcher/SKILL.md",
           "description": "Turn this session into a master dispatcher that delegates tasks to isolated worker subagents, tracks branches and PRs on a persistent board, and auto-heals CI failures, conflicts, and bot/maintainer review comments.",
-          "version": "2026.12.09"
+          "version": "2026.12.15"
         },
         {
           "name": "antfu-repo-security",
@@ -3429,7 +3429,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "665a2d04a818b88e57e5f535f958794134857c25",
+      "commit_hash": "4cf254eb8ad1036500595515332f8b3030c25cce",
       "skills": [
         {
           "name": "wait-what",
@@ -3612,15 +3612,15 @@
           "version": ""
         },
         {
-          "name": "setup-ts-deep-modules",
-          "path": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
-          "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
+          "name": "ea",
+          "path": "skills/in-progress/ea/SKILL.md",
+          "description": "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context.",
           "version": ""
         },
         {
-          "name": "chief-of-staff",
-          "path": "skills/in-progress/chief-of-staff/SKILL.md",
-          "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
+          "name": "setup-ts-deep-modules",
+          "path": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+          "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
           "version": ""
         },
         {
@@ -3670,7 +3670,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "f0c26a9584064f615d520e5589d070adaaaafc78",
+      "commit_hash": "3a369962f6b0345c59a553a38c7d1fe4ffe85aa0",
       "skills": [
         {
           "name": "openspec",
@@ -7034,7 +7034,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "a708b41a936c9aeb073f5cf0baaa4b5ff003f7ad",
+      "commit_hash": "98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5",
       "skills": [
         {
           "name": "network-interface-health",
