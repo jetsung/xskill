@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:23:06.657Z",
+  "updated_at": "2026-12-16T10:38:40.018Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "ecb02268b515947916b88e818aa253de7cab48e0",
+      "commit_hash": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -1464,6 +1464,12 @@
           "name": "project-workflow-analysis-blueprint-generator",
           "path": "skills/project-workflow-analysis-blueprint-generator/SKILL.md",
           "description": "Comprehensive technology-agnostic prompt generator for documenting end-to-end application workflows. Automatically detects project architecture patterns, technology stacks, and data flow patterns to generate detailed implementation blueprints covering entry points, service layers, data access, error handling, and testing approaches across multiple technologies including .NET, Java/Spring, React, and microservices architectures.",
+          "version": ""
+        },
+        {
+          "name": "chromium-tab-visibility",
+          "path": "skills/chromium-tab-visibility/SKILL.md",
+          "description": "Diagnose missing visibilitychange events when a Chromium tab goes into the background, especially when a Playwright test behaves differently from the browser desktop. Use for background polling, media pause and resume, or page lifecycle tests.",
           "version": ""
         },
         {
@@ -3429,7 +3435,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "commit_hash": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "skills": [
         {
           "name": "wait-what",
@@ -7034,7 +7040,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5",
+      "commit_hash": "bf100d562a6643406a67a0ec3c63a6b68058112f",
       "skills": [
         {
           "name": "network-interface-health",
