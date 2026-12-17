@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:58:27.060Z",
+  "updated_at": "2026-12-17T12:06:52.046Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "7e25b7e1497d9680694f7839bc048a695f14f85b",
+      "commit_hash": "66ba5f9707b703ba5e699f5361e29ec86040b580",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -3435,7 +3435,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit_hash": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "skills": [
         {
           "name": "wait-what",
@@ -7040,7 +7040,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "bf100d562a6643406a67a0ec3c63a6b68058112f",
+      "commit_hash": "212717e508c9a0f30032cda16d192cc5c3fa976b",
       "skills": [
         {
           "name": "network-interface-health",
