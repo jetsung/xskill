@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:38:40.018Z",
+  "updated_at": "2026-12-17T03:58:27.060Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "09282f29d6d8c7d54a4b503fb9aa02b606f49cf4",
+      "commit_hash": "7e25b7e1497d9680694f7839bc048a695f14f85b",
       "skills": [
         {
           "name": "batch-script-progress",
