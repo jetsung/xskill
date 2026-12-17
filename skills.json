@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:06:52.046Z",
+  "updated_at": "2026-12-17T21:38:29.452Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -7040,7 +7040,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "212717e508c9a0f30032cda16d192cc5c3fa976b",
+      "commit_hash": "9e53ecea6400ec3ded1c1dfeaff1a88ed7b50b79",
       "skills": [
         {
           "name": "network-interface-health",
@@ -8761,7 +8761,7 @@
         {
           "name": "verification-loop",
           "path": "skills/verification-loop/SKILL.md",
-          "description": "Run a six-phase verification of a Claude Code session's work — build, type check, lint, tests with coverage, security grep, and diff review — then produce a PASS/FAIL verification report. Use when verifying work after completing a feature or refactor, before creating a PR, or when quality gates must pass.",
+          "description": "Verify coding changes with project-pinned build, type, lint, test, security, and diff checks. Use when verifying work after completing a feature or refactor, before creating a PR, or when quality gates must pass.",
           "version": ""
         },
         {
