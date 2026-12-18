@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:38:29.452Z",
+  "updated_at": "2026-12-18T03:18:26.764Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "66ba5f9707b703ba5e699f5361e29ec86040b580",
+      "commit_hash": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172",
       "skills": [
         {
           "name": "batch-script-progress",
@@ -258,6 +258,12 @@
           "name": "gh-attach",
           "path": "skills/gh-attach/SKILL.md",
           "description": "Uploads a local file (screenshot, image, PDF, zip, video) to GitHub user-attachments, downloads GitHub user-attachments, and embeds local files in a PR, issue, or comment. Use when asked to \"attach a screenshot to the PR\", \"add an image to the issue\", \"embed before/after screenshots\", \"attach this file\", or \"download this GitHub attachment\". Powered by `gh-attach`.",
+          "version": ""
+        },
+        {
+          "name": "receipts",
+          "path": "skills/receipts/SKILL.md",
+          "description": "Evidence-based completion receipts and living RECEIPTS.md ledgers for coding projects. Activate when asked how done, far along, ship-ready, or percentage-complete a project/app/milestone is, how many agent-hours/time is left, to review/rate or honestly assess repo readiness, to update RECEIPTS.md, or when evaluating a milestone/release done claim. Do NOT activate for PR/diff code reviews, single-file critiques, writing reviews, or routine single-task completions—even when RECEIPTS.md exists.",
           "version": ""
         },
         {
