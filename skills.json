@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:12:32.986Z",
+  "updated_at": "2026-12-19T11:15:36.035Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3441,7 +3441,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit_hash": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "skills": [
         {
           "name": "to-questionnaire",
@@ -7046,7 +7046,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commit_hash": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
       "skills": [
         {
           "name": "perl-patterns",
