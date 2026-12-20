@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T11:24:50.399Z",
+  "updated_at": "2026-12-20T16:32:49.007Z",
   "sources": [
     {
       "source": "jetsung/skills",
       "url": "https://github.com/jetsung/skills",
-      "commit_hash": "e528441fc4709f4b27e1de08eddb07284e1e4755",
+      "commit_hash": "6503c798d46d8b8c9bd8036f857e47e8abd2cf28",
       "skills": [
         {
           "name": "incremental-translate",
@@ -22,7 +22,7 @@
           "name": "model-channel-sync",
           "path": "skills/model-channel-sync/SKILL.md",
           "description": "管理 AI 模型渠道（provider）配置：①提取真正可用的免费/零价模型（抓取 → 筛选 → 连通性实测 → 剔除不可用 → 给出结论）； ②以 pi 等平台配置为基准，同步/更新渠道、模型、APIKEY 到多个 agent 工具（pi、zcode、dsh、omp、opencode、mimocode、kilo CLI、qoder、codebuddy、dbx、atomcode 等）的配置文件。 凡用户提到\"获取/提取/列出 XX 渠道免费模型\"、\"从价格判断免费模型\"、\"查价格为零的模型\"、\"有哪些免费模型可用\"、 \"给 XX 渠道加免费模型\"、\"这个免费模型能用吗/测试一下\"、\"把模型更新到 pi/omp/opencode/mimocode/kilo CLI/dsh/zcode/qoder/codebuddy/dbx/atomcode\"、 \"以 pi 为基准更新 XX 渠道\"、\"同步渠道/模型/APIKEY 到 XX\"、\"更新 XX 的 APIKEY\"、 \"同步到 mimocode / 覆盖 mimocode 的提供商 / pi 同步到 mimocode / 同步到 kilo CLI / 修复 kilo CLI 配置 / 把 opencode 配置迁移到 kilo CLI\"时，都应使用此技能。 支持配置文件中所有 OpenAI 兼容渠道（openrouter、kilo、opencode、newapi、nvidia、atomgit 等）。",
-          "version": "1.12.0"
+          "version": "1.12.1"
         },
         {
           "name": "google-rust-styleguide",
@@ -7046,7 +7046,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "831f8b447c4e58be4561bc9f26e576a9ddd23bd8",
+      "commit_hash": "58749dcbb288910eafe63fe521fe4180beb05596",
       "skills": [
         {
           "name": "perl-patterns",
