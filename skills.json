@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:44:04.354Z",
+  "updated_at": "2026-12-20T11:24:50.399Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -7046,7 +7046,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
+      "commit_hash": "831f8b447c4e58be4561bc9f26e576a9ddd23bd8",
       "skills": [
         {
           "name": "perl-patterns",
