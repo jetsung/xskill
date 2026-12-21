@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:52:00.569Z",
+  "updated_at": "2026-12-21T23:55:47.366Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "ff621dadd3b03a0494ee6cc1ed6a51972288839f",
+      "commit_hash": "60ca4d06715d0de9735bc1d1a13088b2a7cfbbed",
       "skills": [
         {
           "name": "datanalysis-credit-risk",
@@ -3688,7 +3688,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "b63cc4fb9a9c57b3685d2189113107eefca8ffcb",
+      "commit_hash": "4f28a56a994ddbcdd647c1639036ab8c8b6d62a6",
       "skills": [
         {
           "name": "openspec-ff-change",
@@ -7052,7 +7052,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "59377aebb4b3051898d92774821ed35f4b14fce2",
+      "commit_hash": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
       "skills": [
         {
           "name": "perl-patterns",
