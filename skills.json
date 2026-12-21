@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:32:49.007Z",
+  "updated_at": "2026-12-21T03:15:21.171Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+      "commit_hash": "ff621dadd3b03a0494ee6cc1ed6a51972288839f",
       "skills": [
         {
           "name": "datanalysis-credit-risk",
@@ -474,6 +474,12 @@
           "name": "webapp-testing",
           "path": "skills/webapp-testing/SKILL.md",
           "description": "Use this skill to verify a change in a local web app and to diagnose a broken or blank page. The skill opens the app in a real browser. It collects console errors, failed requests, and screenshots as evidence. Then it finds the cause in the code and confirms the fix. Use it when the user asks if a UI change works or reports a UI bug, a blank page, console errors, or failed requests. Do not use it to write a committed test suite, unit tests, API tests, or native mobile tests.",
+          "version": ""
+        },
+        {
+          "name": "3d-printing",
+          "path": "skills/3d-printing/SKILL.md",
+          "description": "Design 3D-printable parts and assemblies, and model them in FreeCAD, Blender, SketchUp, SOLIDWORKS, Autodesk Inventor, Rhino, OpenSCAD, or other CAD software. Use when asked to model a part for printing; size clearances for parts that assemble or move right off the print bed; add clearance holes, tapped or printed threads, heat-set inserts, nut traps, or screw bosses for UNC, UNF, or ISO metric fasteners; export STL, 3MF, or STEP; check a mesh; slice one or more models into a print-ready G-code file with a slicer command line; set up, reach, or upload to a print host such as OctoPrint, or Klipper with Moonraker, Mainsail, or Fluidd; or choose a printer, slicer, material, or process (FDM, resin, SLS, metal). Also covers molded plastic part features (nominal wall, ribs, gussets, bosses, snap fits, doghouses, locators, clip towers) and taking printed prototypes to injection molding, metal, or ceramic production. Bundles STL models of common molded features from consumer products and electronics.",
           "version": ""
         },
         {
