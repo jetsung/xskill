@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22T13:13:50.520Z",
+  "updated_at": "2026-12-22T22:38:52.907Z",
   "sources": [
     {
       "source": "jetsung/skills",
       "url": "https://github.com/jetsung/skills",
-      "commit_hash": "6503c798d46d8b8c9bd8036f857e47e8abd2cf28",
+      "commit_hash": "e5adfe5b53c7dade7ec70e5986f79c3e4e4308d8",
       "skills": [
         {
           "name": "incremental-translate",
@@ -67,6 +67,12 @@
           "version": "1.0.0"
         },
         {
+          "name": "nginx-site",
+          "path": "skills/nginx-site/SKILL.md",
+          "description": "管理 Nginx 站点配置的增删改查时使用。涵盖：新增站点（反向代理/静态目录/PHP/路径前缀路由）、查询站点列表与详情、修改 upstream/证书/日志、删除站点、Docker 容器后端 IP 同步、nginx -t 校验与 reload。当用户提到 nginx 站点、反代配置、upstream、conf.d、新增/删除/修改站点、ssl 证书配置、acme 证书时加载。",
+          "version": "1.1"
+        },
+        {
           "name": "model-update",
           "path": "skills/model-update/SKILL.md",
           "description": "从上游渠道获取模型列表并新增/更新到目标 AI 平台配置：读取 <CHANNEL>_BASE_URL 与 <CHANNEL>_API_KEY，请求 OpenAI 兼容 /models，缓存到 ~/.cache/models/<渠道>.jsonc， 由 AI 依据目标平台格式生成字段映射，再按模型 id 幂等合并、备份并校验写入。 当用户说「添加/更新 <渠道> 渠道到 <平台>」「把 XX 渠道的模型更新到 pi」「给 pi 加 XX 渠道」 或要求从上游渠道同步模型到某平台时使用。",
@@ -83,7 +89,7 @@
     {
       "source": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "commit_hash": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit_hash": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "skills": [
         {
           "name": "skill-creator",
@@ -3284,7 +3290,7 @@
     {
       "source": "addyosmani/agent-skills",
       "url": "https://github.com/addyosmani/agent-skills",
-      "commit_hash": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "commit_hash": "702dac3bb2282d8c88c003acb15070e21331cd08",
       "skills": [
         {
           "name": "planning-and-task-breakdown",
@@ -3688,7 +3694,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "4f28a56a994ddbcdd647c1639036ab8c8b6d62a6",
+      "commit_hash": "53d37f235930fafc95161f7bf1d916c8102b4155",
       "skills": [
         {
           "name": "openspec-ff-change",
