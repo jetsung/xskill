@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:55:47.366Z",
+  "updated_at": "2026-12-22T04:57:04.356Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -204,7 +204,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "60ca4d06715d0de9735bc1d1a13088b2a7cfbbed",
+      "commit_hash": "162f673bfd07588d9b5ae48517b5327cbe93dc54",
       "skills": [
         {
           "name": "datanalysis-credit-risk",
