@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:23:16.455Z",
+  "updated_at": "2026-12-27T21:43:01.557Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3507,7 +3507,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "commit_hash": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "skills": [
         {
           "name": "to-questionnaire",
@@ -3748,7 +3748,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "4f1cfc7be541eb04ecb11f4356d2642bdf6c9d17",
+      "commit_hash": "148663aed0b3554335c262215d280b2dbbed292d",
       "skills": [
         {
           "name": "openspec-ff-change",
