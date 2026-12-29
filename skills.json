@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:10:44.971Z",
+  "updated_at": "2026-12-29T01:23:03.639Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3507,7 +3507,7 @@
     {
       "source": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "commit_hash": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
+      "commit_hash": "558baad362af1352fb24c7998d758ba15ed8d581",
       "skills": [
         {
           "name": "to-questionnaire",
@@ -3748,7 +3748,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "a3a5b0425e0499d126e8bd320d6cbca0e59a645b",
+      "commit_hash": "a408ed5485437c7eaa07e98679c0c6a7f4e12f99",
       "skills": [
         {
           "name": "openspec-ff-change",
@@ -3819,7 +3819,7 @@
         {
           "name": "openspec-archive-change",
           "path": "skills/openspec-archive-change/SKILL.md",
-          "description": "Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete. Also use when the user says \"openspec archive\" or \"opsx archive\".",
+          "description": "Archive a completed OpenSpec change. Use when the user wants to finalize and archive a change after implementation is complete. Also use when the user says \"openspec archive\" or \"opsx archive\".",
           "version": "1.0"
         },
         {
@@ -7112,7 +7112,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "1ac9ecb1785281ed310d049b8561e09f8df6888e",
+      "commit_hash": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
       "skills": [
         {
           "name": "perl-patterns",
