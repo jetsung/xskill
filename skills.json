@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:23:03.639Z",
+  "updated_at": "2026-12-29T14:16:20.716Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -210,7 +210,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+      "commit_hash": "ea868734db309b254d2aad21a2e6bc04b71f2304",
       "skills": [
         {
           "name": "datanalysis-credit-risk",
@@ -3748,7 +3748,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "a408ed5485437c7eaa07e98679c0c6a7f4e12f99",
+      "commit_hash": "7c853de78c51fc31a2728296f38eae754b9798d5",
       "skills": [
         {
           "name": "openspec-ff-change",
