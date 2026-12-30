@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T13:26:24.452Z",
+  "updated_at": "2026-12-30T23:07:09.184Z",
   "sources": [
     {
       "source": "jetsung/skills",
       "url": "https://github.com/jetsung/skills",
-      "commit_hash": "25779b9da6f77f2e50eb7628e4e004859ac323ee",
+      "commit_hash": "6df4daa50333db85b6e6386eae1ae232b2304384",
       "skills": [
         {
           "name": "incremental-translate",
@@ -61,6 +61,12 @@
           "version": "1.3.1"
         },
         {
+          "name": "atomgit-web-token",
+          "path": "skills/atomgit-web-token/SKILL.md",
+          "description": "获取 atomgit.com 网页登录态中的 GITCODE_ACCESS_TOKEN，并可通过 MirGit MCP 刷新 AtomGit 平台账号的网页令牌。流程：先确保 sctl MCP（ScriptCat）已连接、安装或复用 atomgit-web-token 后台脚本，再运行脚本从 GM_log 读取密钥，最后用 MirGit MCP (list_platforms + update_platform) 核对账号并在用户二次确认后同步 web_token。当用户要求获取/复制/刷新 atomgit 令牌、GITCODE_ACCESS_TOKEN，或要求把网页令牌同步到 MirGit 的 AtomGit 账号时使用。",
+          "version": "0.1.0"
+        },
+        {
           "name": "atuin",
           "path": "skills/atuin/SKILL.md",
           "description": "Install, configure, drive, sync, and troubleshoot Atuin — the shell-history tool that replaces the shell's built-in history with a SQLite database recording cwd, exit code, duration, host, and session, with optional end-to-end encrypted sync and an in-process daemon. Use when the user asks to install Atuin, set up the shell plugin, register / login / sync an account, import old history, search / filter / delete history, tune config.toml or keybindings, exclude secrets and noisy commands, install AI-agent hooks (claude-code, codex, opencode, pi), write .atuin/skills, self-host a sync server, or run `atuin doctor`.",
@@ -69,8 +75,8 @@
         {
           "name": "update-gh-action-version",
           "path": "skills/update-gh-action-version/SKILL.md",
-          "description": "自动更新 GitHub Actions 工作流文件中使用的 Action 版本。使用场景：用户需要更新 GitHub Actions workflow 文件中的 action 版本，或者要求升级到最新版本。",
-          "version": "1.0.0"
+          "description": "自动更新 GitHub Actions 工作流文件中使用的 Action 版本，替换为具体的版本 tag（仓库无任何 tag 时使用最新 commit id）。使用场景：用户需要更新 GitHub Actions workflow 文件中的 action 版本，或者要求升级到最新版本。",
+          "version": "1.1.0"
         },
         {
           "name": "nginx-site",
@@ -216,7 +222,7 @@
     {
       "source": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
-      "commit_hash": "ea868734db309b254d2aad21a2e6bc04b71f2304",
+      "commit_hash": "728bded519cd7f7700aebdb3179d5613ac13cf24",
       "skills": [
         {
           "name": "datanalysis-credit-risk",
@@ -7118,7 +7124,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "20601d77d71c3a2b67ce175f622610251143ff4e",
+      "commit_hash": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
       "skills": [
         {
           "name": "perl-patterns",
