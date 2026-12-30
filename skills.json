@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:57:15.180Z",
+  "updated_at": "2026-12-30T13:26:24.452Z",
   "sources": [
     {
       "source": "jetsung/skills",
@@ -3350,7 +3350,7 @@
     {
       "source": "addyosmani/agent-skills",
       "url": "https://github.com/addyosmani/agent-skills",
-      "commit_hash": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "commit_hash": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
       "skills": [
         {
           "name": "planning-and-task-breakdown",
@@ -7118,7 +7118,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
+      "commit_hash": "20601d77d71c3a2b67ce175f622610251143ff4e",
       "skills": [
         {
           "name": "perl-patterns",
