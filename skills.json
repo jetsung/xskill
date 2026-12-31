@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31T04:26:44.117Z",
+  "updated_at": "2026-12-31T13:41:53.023Z",
   "sources": [
     {
       "source": "jetsung/skills",
       "url": "https://github.com/jetsung/skills",
-      "commit_hash": "6df4daa50333db85b6e6386eae1ae232b2304384",
+      "commit_hash": "e19d27270dd48bddaf0a280137b3d8b61f7b4c86",
       "skills": [
         {
           "name": "incremental-translate",
@@ -95,6 +95,12 @@
           "path": "skills/huawei-deveco-studio-fetch/SKILL.md",
           "description": "提取华为 DevEco Studio 下载地址与 SHA-256。当用户需要从华为开发者联盟下载中心（developer.huawei.com/consumer/cn/download）获取 DevEco Studio / Command Line Tools 的签名下载链接与 SHA-256 校验值时使用，尤其是不真正下载、只读取响应头 x-amz-content-sha256 的场景。触发示例：①“提取华为 DevEco 下载地址与 SHA-256”；②“获取 DevEco Studio Mac 版下载链接和校验和”；③“huawei-deveco-studio-fetch”；④“下载中心最新版的签名 URL 和 sha256”。仅在与 chrome-devtools MCP 配合、浏览器以真正 headless 模式运行时使用。",
           "version": "1.0.0"
+        },
+        {
+          "name": "language-project-init",
+          "path": "skills/language-project-init/SKILL.md",
+          "description": "初始化或检查编程语言项目的清单文件与通用项目文件（LICENSE、justfile、direnv 环境文件、可选文档站点）。支持 Rust（Cargo.toml 元数据、deb/rpm 打包配置）与 Python（pyproject.toml、uv/ruff/pytest 配置）项目，以及 prek.toml、.gitignore 与 justfile 规则。当用户要求「初始化 Rust 项目」「初始化 Python 项目」「新建项目并配置 Cargo.toml/pyproject.toml」「检查项目清单规范」「补全项目元数据」「添加 deb/rpm 打包配置」「添加/检查 prek.toml」「初始化项目通用文件/许可证/justfile/direnv」「添加文档站点」时使用本技能。",
+          "version": "1.3.0"
         }
       ]
     },
@@ -7124,7 +7130,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
+      "commit_hash": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
       "skills": [
         {
           "name": "perl-patterns",
