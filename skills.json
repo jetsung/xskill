@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T14:13:18.118Z",
+  "updated_at": "2027-01-02T04:10:05.542Z",
   "sources": [
     {
       "source": "jetsung/skills",
       "url": "https://github.com/jetsung/skills",
-      "commit_hash": "7bbe263f3651b1b514d198af578925894164ee5c",
+      "commit_hash": "2aab165df639160f9c9a0ea80ca771e6a5c7b76e",
       "skills": [
         {
           "name": "stalwart-deploy",
@@ -63,8 +63,8 @@
         {
           "name": "language-project-init",
           "path": "skills/language-project-init/SKILL.md",
-          "description": "初始化或检查编程语言项目的清单文件与通用项目文件（LICENSE、justfile、direnv 环境文件、可选文档站点）。支持 Rust（Cargo.toml 元数据、deb/rpm 打包配置）与 Python（pyproject.toml、uv/ruff/pytest 配置）项目，以及 prek.toml、.gitignore 与 justfile 规则。当用户要求「初始化 Rust 项目」「初始化 Python 项目」「新建项目并配置 Cargo.toml/pyproject.toml」「检查项目清单规范」「补全项目元数据」「添加 deb/rpm 打包配置」「添加/检查 prek.toml」「初始化项目通用文件/许可证/justfile/direnv」「添加文档站点」时使用本技能。",
-          "version": "1.3.0"
+          "description": "初始化或检查编程语言项目的清单文件与通用项目文件（LICENSE、justfile、direnv 环境文件）。支持 Rust（Cargo.toml 元数据、deb/rpm 打包配置）与 Python（pyproject.toml、uv/ruff/pytest 配置）项目，以及 prek.toml、.gitignore 与 justfile 规则；内置 CI/发布/Docker/文档模板库，由 AI 按项目类型选择并优化，可按需可选初始化文档站点（zensical.toml + docs/，API 项目由 AI 生成部署到文档站点的 llms.txt）、Docker（含 CN.Dockerfile）、GitHub Actions（CI/方言集成/原生发布，Rust 区分单平台/跨平台 CLI/桌面软件/Docker/文档部署）。当用户要求「初始化 Rust 项目」「初始化 Python 项目」「新建项目并配置 Cargo.toml/pyproject.toml」「检查项目清单规范」「补全项目元数据」「添加 deb/rpm 打包配置」「添加/检查 prek.toml」「初始化项目通用文件/许可证/justfile/direnv」「添加文档站点」「生成 llms.txt」「添加 Docker 部署/CN.Dockerfile」「添加 GitHub Actions/CI 工作流」「初始化 CI/发布流水线」「优化 Rust GitHub Actions（单平台/桌面）」时使用本技能。",
+          "version": "1.6.0"
         },
         {
           "name": "atomgit-web-token",
@@ -77,6 +77,12 @@
           "path": "skills/git-commit-me/SKILL.md",
           "description": "Generates standardized git commit messages following the Conventional Commits format with Chinese descriptions. Use when committing changes, creating git commits, or writing commit messages.",
           "version": "1.3.1"
+        },
+        {
+          "name": "agentgateway",
+          "path": "skills/agentgateway/SKILL.md",
+          "description": "配置、排查和扩展 agentgateway（MCP/LLM/A2A 网关）时使用。涵盖：新增带认证头的 MCP 上游服务器（顶层简化 mcp 块 + endpoints）、入站 API Key 认证、存储模式与 UI 配置持久化、启动报错排查（binds 弃用、host/path 校验、OIDC_COOKIE_SECRET、route not found 等）。当用户提到 agentgateway、MCP 网关、mcp targets、endpoints、requestHeaderModifier、/srv/agentgateway 或 /etc/komodo/stacks/agentgateway 时加载。",
+          "version": "1.0.0"
         },
         {
           "name": "atuin",
@@ -3772,7 +3778,7 @@
     {
       "source": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
-      "commit_hash": "44db134422e9a8e730e00a5c789a6b7d23a57027",
+      "commit_hash": "1f4dd533194d9ca2aa549c2829cae87abf388612",
       "skills": [
         {
           "name": "openspec-onboard",
@@ -7136,7 +7142,7 @@
     {
       "source": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "commit_hash": "72d0fe2643fa32c3f985304b926201df52b23c6e",
+      "commit_hash": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
       "skills": [
         {
           "name": "customs-trade-compliance",
